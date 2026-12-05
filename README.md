@@ -8,6 +8,12 @@
 **Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Productivity` `Timer`
 
+## 🚀 Setup
+1. Download the project and extract it, then install Node.js 18 or newer
+2. Create a bot and copy the token and Application ID, then put them in `.env`
+3. Install the packages with `npm install`, then start the bot with `npm start`
+4. Use `/pomodoro focus:25 break:5`. Note: timers end if the bot is restarted
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env`
